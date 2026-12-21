@@ -1,0 +1,15 @@
+# Credits
+
+This project is free and open source, under the MIT licence.
+
+## Author
+
+- Name: Raj Basu
+- Full name: Aparajit Basu
+- LinkedIn: <https://www.linkedin.com/in/rajbasu>
+
+## Places
+
+Made for India, the USA, the UK, the EU and Singapore only. We do not offer it for use in any other place. This is a notice, not a licence term.
+
+The copyright holder is named in [LICENSE](LICENSE).
